@@ -1,4 +1,4 @@
-# 🎓 Liga Acadêmica Manager (MongoDB Project)
+# 🎓 Liga Acadêmica Manager (Projeto MongoDB)
 
 Projeto desenvolvido para a disciplina de **Banco de Dados** do **CIn-UFPE**.
 

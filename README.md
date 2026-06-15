@@ -165,3 +165,5 @@ Este projeto contempla todos os itens exigidos na especificação:
 ```
 
 > **Obs.:** Ao colar cada script, pule a linha `use ligas_db;` e execute-a separadamente antes do restante do código.
+>
+> **Obs. 2:** Nos scripts `02` e `03`, recomenda-se executar **uma consulta por vez** (copiando cada bloco isoladamente). Ao colar o script inteiro de uma vez, o Mongosh concatena e colapsa os resultados intermediários, exibindo apenas os títulos das seções sem os dados. Rodando bloco a bloco, cada resultado aparece completo — ideal para a captura dos prints.

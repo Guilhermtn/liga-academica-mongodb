@@ -1,6 +1,6 @@
 # 🎓 Liga Acadêmica Manager (MongoDB Project)
 
-Projeto desenvolvido para a disciplina de **Gerenciamento de Dados e Informação (IF685)** do **CIn-UFPE**.
+Projeto desenvolvido para a disciplina de **Banco de Dados** do **CIn-UFPE**.
 
 **Semestre:** 2026.1
 
